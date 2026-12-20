@@ -16,7 +16,7 @@
 <style>
 @font-face{font-family:"Bricolage";src:url(../../assets/fonts/bricolage-latin-wght.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Bricolage";src:url(../../assets/fonts/bricolage-latin-ext-wght.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-:root{--paper:#f5efe4;--paper-2:#ebe2d2;--card:#fffcf6;--ink:#17140f;--ink-2:#4f483d;--muted:#776e60;--line:#e1d6c3;--line-2:#cdbfa7;--gold:#f2b84b;--gold-hi:#f7c869;--gold-ink:#8a5d0e;--stage:#100e0b;--stage-line:#34302a;--font:"Bricolage","Segoe UI",system-ui,sans-serif;--gutter:clamp(16px,4vw,48px)}
+:root{--paper:#f5efe4;--paper-2:#ebe2d2;--card:#fffcf6;--ink:#17140f;--ink-2:#4f483d;--muted:#6a6256;--line:#e1d6c3;--line-2:#cdbfa7;--gold:#f2b84b;--gold-hi:#f7c869;--gold-ink:#8a5d0e;--stage:#100e0b;--stage-line:#34302a;--font:"Bricolage","Segoe UI",system-ui,sans-serif;--gutter:clamp(16px,4vw,48px)}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16.5px;line-height:1.65;overflow-x:hidden}
@@ -27,12 +27,12 @@ h1,h2,h3{margin:0;font-weight:760;letter-spacing:-.03em;line-height:1.02}
 .wrap{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter)}
 .top{position:sticky;top:0;z-index:20;background:rgb(245 239 228 / .92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:22px;height:70px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo{display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;margin-right:auto}
 .logo svg{width:36px;height:36px}
 .logo .av{width:36px;height:36px;flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgb(233 184 102 / .55)}
 .logo b{display:block;font-weight:800;letter-spacing:.14em;font-size:.92rem;line-height:1}
 .logo small{display:block;font-weight:600;letter-spacing:.34em;font-size:.55rem;color:var(--muted);margin-top:4px}
-.top a.l{text-decoration:none;font-weight:550;font-size:.93rem;color:var(--ink-2)}
+.top a.l{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:550;font-size:.93rem;color:var(--ink-2)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:inherit;font-weight:650;font-size:.95rem;text-decoration:none;border:0;cursor:pointer}
 .btn svg{width:18px;height:18px}
 .btn-g{background:var(--gold);color:var(--ink)}.btn-g:hover{background:var(--gold-hi)}
@@ -79,6 +79,7 @@ h2{font-size:clamp(1.9rem,1.2rem + 2.2vw,3rem)}
 footer{margin-top:clamp(48px,6vw,80px);padding:26px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
 footer nav{display:flex;gap:18px}
+footer nav a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:900px){.head{grid-template-columns:1fr}.kann{grid-template-columns:1fr 1fr}.cta{grid-template-columns:1fr}}
 @media (max-width:520px){.kann,.nav2{grid-template-columns:1fr}.nav2 a:last-child{text-align:left}}
 </style>
@@ -86,12 +87,12 @@ footer nav{display:flex;gap:18px}
 <body style="--dot:#f5b301">
 <header class="top"><div class="wrap">
   <a class="logo" href="/" aria-label="NUVORA Studio, zur Startseite"><img class="av" src="/assets/brand/nuvora-n-128.webp" alt="" width="40" height="40"><span><b>NUVORA</b><small>STUDIO</small></span></a>
-  <a class="l" href="/#arbeiten">Alle Arbeiten</a>
+  <a class="l" href="/arbeiten/">Alle Arbeiten</a>
   <a class="l" href="/#preise">Preise</a>
   <a class="btn btn-g" href="/#anfrage">Vorschau anfragen</a>
 </div></header>
 <main class="wrap">
-  <p class="crumb"><a href="/">Start</a> / <a href="/#arbeiten">Arbeiten</a> / Hellwatt Elektro &amp; Solar</p>
+  <p class="crumb"><a href="/">Start</a> / <a href="/arbeiten/">Arbeiten</a> / Hellwatt Elektro &amp; Solar</p>
   <div class="head">
     <div><span class="idea"><i></i>Idee: Sonnenrechner</span><h1>Hellwatt Elektro &amp; Solar</h1></div>
     <dl class="facts"><dt>Branche</dt><dd>Elektro und Photovoltaik</dd><dt>Art</dt><dd>Demo, Betrieb frei erfunden</dd><dt>Umfang</dt><dd>Design, Texte, Handy-Fassung</dd></dl>
@@ -111,7 +112,7 @@ footer nav{display:flex;gap:18px}
     <p>Passt auch für: Elektriker, Solarteure, Heizung und Sanitär, Wärmepumpen.</p>
   </section>
   <section class="cta" aria-labelledby="h-cta">
-    <div><h2 id="h-cta">So eine Seite für Ihren Betrieb?</h2><p>Ich baue Ihnen eine kostenlose Vorschau mit Ihrem Namen und Ihren Leistungen. Die Idee passe ich an Ihre Branche an. Eine Seite mit eigener Idee wie diese gibt es im Paket Premium ab 1.490 €, einfachere Seiten ab 350 €. Den Festpreis bekommen Sie vorher schriftlich.</p></div>
+    <div><h2 id="h-cta">So eine Seite für Ihren Betrieb?</h2><p>Ich baue Ihnen eine kostenlose Vorschau mit Ihrem Namen und Ihren Leistungen. Die Idee passe ich an Ihre Branche an. Eine Seite mit eigener Idee wie diese gibt es im Paket Premium ab 1.490 €, einfachere Seiten ab 350 €. Den genauen Preis bekommen Sie vorher schriftlich.</p></div>
     <div class="btns"><a class="btn btn-d" href="https://wa.me/491758939589?text=Hallo%20Jason%2C%20ich%20habe%20die%20Demo%20Hellwatt%20Elektro%20%26%20Solar%20gesehen%20und%20h%C3%A4tte%20gern%20so%20etwas%20f%C3%BCr%20meinen%20Betrieb." rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Per WhatsApp fragen</a><a class="btn btn-o" href="/#anfrage">Anfrage-Formular</a></div>
   </section>
   <nav class="nav2" aria-label="Weitere Arbeiten">

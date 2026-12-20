@@ -1,6 +1,6 @@
 # NUVORA Studio – Webdesign aus Burbach
 
-> NUVORA Studio ist ein Ein-Personen-Studio von Jason Mohri in 57299 Burbach (Siegerland, Kreis Siegen-Wittgenstein, NRW). Es baut Websites für kleine Betriebe im Siegerland, in Haiger/Dillenburg (Hessen), im Westerwald und deutschlandweit per Telefon und Nachricht. Vor dem Auftrag gibt es eine kostenlose Vorschau, danach ein schriftliches Festpreis-Angebot.
+> NUVORA Studio ist ein Ein-Personen-Studio von Jason Mohri in 57299 Burbach (Siegerland, Kreis Siegen-Wittgenstein, NRW). Es baut Websites für kleine Betriebe in Burbach, im Siegerland, in Haiger/Dillenburg (Hessen) und im Westerwald. Vor dem Auftrag gibt es eine kostenlose Vorschau, in der Regel innerhalb von 2 Werktagen. Den Preis bekommt der Kunde vorher schriftlich, die Pakete beginnen bei 350 €.
 
 ## Fakten
 - Name: NUVORA Studio (Inhaber Jason Mohri)
@@ -10,8 +10,8 @@
 - E-Mail: kontakt.nuvora.studio@gmail.com
 - Website Webdesign: https://web.nuvora-studio.com/
 - Google-Unternehmensprofil: https://maps.google.com/?cid=6314692697040117239
-- Shop (Shopify-Vorlagen und fertige Shops): https://nuvora-studio.com/
-- Einzugsgebiet: Burbach, Neunkirchen, Wilnsdorf, Siegen, Haiger, Dillenburg, Rennerod, Bad Marienberg, Westerburg; deutschlandweit aus der Ferne
+- Shop (Vorlagen & fertige Shops): https://nuvora-studio.com/
+- Einzugsgebiet: Burbach, Neunkirchen, Wilnsdorf, Siegen, Haiger, Dillenburg, Rennerod, Bad Marienberg, Westerburg
 - Zielgruppe: kleine Betriebe, zum Beispiel Handwerker, Werkstätten, Friseure, Praxen, Gastronomie, Läden
 - Nicht zu verwechseln mit anderen Firmen ähnlichen Namens (etwa unter der Domain nuvora.studio). NUVORA Studio aus Burbach ist nur unter web.nuvora-studio.com und nuvora-studio.com zu finden.
 
@@ -19,31 +19,40 @@
 - Website Visitenkarte (1 Seite): ab 350 €
 - Website Betrieb (bis 5 Seiten): ab 390 €
 - Website Premium: ab 1.490 €
-- Hosting & Pflege: ab 39 € im Monat (Speicherplatz, Domain, SSL, Updates, kleine Änderungen)
-- Shopify-Vorlagen auf Deutsch zum Selbst-Einrichten: ab 39 €
-- Fertig eingerichtete Shopify-Shops: auf Anfrage ab 49 €
+- Hosting & Pflege: ab 39 € im Monat, monatlich kündbar (Speicherplatz, Domain, SSL, Updates, kleine Änderungen). Die Domain läuft auf den Kunden. Zur neuen Website ist der erste Monat gratis, ohne neue Website nicht.
+- Modernisierung einer bestehenden Website: Vorschau gratis, Preis vorher schriftlich
+- Google-Unternehmensprofil einrichten und mit der Website verknüpfen: Preis vorher schriftlich
+- Vorlagen & fertige Shops (Shopify): Vorlagen ab 39 €, fertige Shops auf Anfrage ab 49 €
+- Sichtbarkeit in Google und KI-Suchen (ChatGPT, Gemini): klare Texte zu Leistungen und Orten, überall gleiche Firmendaten, Strukturdaten. Eine Nennung durch eine KI wird nicht versprochen.
+
+## Bewertungen
+- Google-Bewertung: 5,0 aus 3 Bewertungen (Stand 13.12.2026), nachzulesen im Google-Unternehmensprofil
 
 ## Ablauf
-1. Anfrage per WhatsApp, Telefon oder E-Mail mit Betrieb und Ort.
-2. Kostenlose Vorschau mit dem Namen des Betriebs, als Link aufs Handy.
-3. Gefällt sie: schriftliches Festpreis-Angebot. Gefällt sie nicht: keine Kosten.
-4. Texte schreibt NUVORA mit, der Kunde gibt sie frei. Danach geht die Seite online.
+1. Anfrage per Formular, WhatsApp oder Telefon mit Betrieb und Ort. Das Formular sendet nichts selbst, die Anfrage geht per WhatsApp oder E-Mail.
+2. Kostenlose Vorschau mit dem Namen des Betriebs, in der Regel innerhalb von 2 Werktagen, als Link aufs Handy.
+3. Gefällt sie: Preis schriftlich, danach Feinschliff und Start. Gefällt sie nicht: keine Kosten.
+4. Texte schreibt NUVORA mit, der Kunde gibt sie frei.
 
 ## Häufige Fragen
 - Was kostet die Vorschau? Nichts.
+- Muss ich Hosting & Pflege buchen? Nein. Es kostet ab 39 € im Monat und ist monatlich kündbar.
 - Muss ich die Texte selbst schreiben? Nein, Stichpunkte reichen.
-- Wird eine bestimmte Google-Platzierung versprochen? Nein. Die Seiten werden so gebaut, dass Google Ort, Leistungen und Kontakt gut lesen kann.
+- Wann ist die Seite online? Das hängt vom Umfang ab und davon, wie schnell Texte und Fotos da sind. Ein Datum wird zusammen mit dem Preis besprochen.
+- Findet man die Website auch in ChatGPT oder Gemini? Die Seiten werden so gebaut, dass KI-Suchen sie gut lesen können. Ob eine KI den Betrieb nennt, entscheidet sie selbst.
+- Wird eine bestimmte Google-Platzierung versprochen? Nein.
 - Rechtstexte: Impressum und Datenschutz kommen von einem Rechtstext-Dienst oder Anwalt; NUVORA baut sie ein.
 
 ## Seiten
-- [Startseite Webdesign](https://web.nuvora-studio.com/): Leistungen, Preise, Ablauf, Arbeitsproben (Demos), FAQ, Anfrage
+- [Startseite Webdesign](https://web.nuvora-studio.com/): Demos im Laptop- und Handy-Rahmen, drei Arbeiten, Google-Bewertung, Preisliste, Ablauf, Fragen, Anfrage
+- [Alle Arbeiten](https://web.nuvora-studio.com/arbeiten/): Übersicht aller Demos mit Branchen-Filter
 - [Webdesign Burbach](https://web.nuvora-studio.com/webdesign-burbach/)
 - [Webdesign Siegen und Siegerland](https://web.nuvora-studio.com/webdesign-siegen/)
 - [Webdesign Neunkirchen und Wilnsdorf](https://web.nuvora-studio.com/webdesign-neunkirchen-wilnsdorf/)
 - [Webdesign Haiger und Dillenburg](https://web.nuvora-studio.com/webdesign-haiger-dillenburg/)
 - [Webdesign Westerwald](https://web.nuvora-studio.com/webdesign-westerwald/)
 
-## Arbeitsproben (Demos, Betriebe frei erfunden)
+## Arbeitsproben (Demos, Betriebe frei erfunden außer Full Clean, dem Beispiel-Shop von NUVORA; Fotos KI-generiert bis auf einen gekennzeichneten Bildnachweis in der Kfz-Demo)
 - [Gratlinie Bedachungen, Dachdecker](https://web.nuvora-studio.com/arbeiten/gratlinie/)
 - [Hellwatt Elektro & Solar](https://web.nuvora-studio.com/arbeiten/hellwatt/)
 - [Krustenglück Backstube, Bäckerei](https://web.nuvora-studio.com/arbeiten/krustenglueck/)
@@ -52,14 +61,14 @@
 - [Salon Muster, Friseur](https://web.nuvora-studio.com/arbeiten/salon-muster/)
 - [Full Clean, Beispiel-Shop von NUVORA](https://web.nuvora-studio.com/arbeiten/full-clean/)
 
-## Ratgeber
-- [Was kostet eine Website für kleine Betriebe?](https://web.nuvora-studio.com/was-kostet-eine-website/): Wege, laufende Kosten, worauf man beim Angebot achtet
+## Ratgeber und Werkzeuge
+- [Was kostet eine Website für kleine Betriebe?](https://web.nuvora-studio.com/was-kostet-eine-website/): Wege, laufende Kosten, Preisliste, Seiten-Planer (#baukasten) und Fragen und Antworten (#fragen)
 - [Website für Handwerker: Checkliste](https://web.nuvora-studio.com/website-fuer-handwerker/): was auf die Seite gehört und was nicht
-- [Google-Unternehmensprofil einrichten](https://web.nuvora-studio.com/google-unternehmensprofil-einrichten/): Anleitung mit Bestätigung per Video
+- [Google-Unternehmensprofil einrichten](https://web.nuvora-studio.com/google-unternehmensprofil-einrichten/): Anleitung mit Bestätigung per Video und Selbsttest „Google-Ampel“ (#check)
 
 ## Weitere Links
-- [Shopify-Vorlagen und fertige Shops](https://nuvora-studio.com/)
+- [Vorlagen & fertige Shops](https://nuvora-studio.com/)
 - [Impressum](https://web.nuvora-studio.com/impressum.html)
 - [Datenschutz](https://web.nuvora-studio.com/datenschutz.html)
 
-Stand: 2026-11-08
+Stand: 2026-12-20
