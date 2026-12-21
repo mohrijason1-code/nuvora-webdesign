@@ -148,14 +148,51 @@ html:not(.js) .chips,html:not(.js) .ctl,html:not(.js) .flipline{display:none}
   .flipline{text-align:center;margin-top:14px}
 }
 
+/* Drei Anliegen: Zettel mit Anliegen, Klick streicht es rose durch und zeigt die Lösung in Gold */
+.pains{list-style:none;margin:clamp(26px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);align-items:start}
+.pain{position:relative;border-radius:4px;background:var(--sheet) repeating-linear-gradient(transparent 0 39px,rgb(42 44 94 / .4) 39px 40px);box-shadow:0 1px 0 rgb(255 255 255 / .05) inset,0 30px 60px -34px #000}
+.pain::before{content:"";position:absolute;left:0;right:0;top:-4px;height:8px;background:radial-gradient(circle at 8px 4px,var(--ground) 3.2px,transparent 3.7px) 0 0/16px 8px repeat-x;pointer-events:none}
+.pain:nth-child(odd){transform:rotate(-.5deg)}
+.pain:nth-child(even){transform:rotate(.45deg)}
+.pain h3{font-size:inherit;font-weight:inherit;letter-spacing:0;line-height:inherit}
+.pain button{display:grid;grid-template-columns:minmax(0,1fr) 34px;gap:14px;align-items:start;width:100%;min-height:96px;padding:22px clamp(16px,1.6vw,22px) 18px;border:0;background:none;color:var(--ink);font:inherit;font-size:clamp(1.08rem,1rem + .3vw,1.25rem);font-weight:680;letter-spacing:-.015em;line-height:1.3;text-align:left;cursor:pointer;border-radius:4px}
+.pain .pb{background:linear-gradient(var(--rose),var(--rose)) 0 56%/0% 2.5px no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .55s var(--ease),color .3s}
+.pain .pl{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1.5px rgb(244 191 95 / .6);color:var(--gold);transition:transform .35s var(--ease),background-color .2s}
+.pain .pl svg{width:16px;height:16px}
+.pain button:hover .pl{background:rgb(244 191 95 / .12)}
+.pain.open .pb{background-size:100% 2.5px;color:var(--ink-2)}
+.pain.open .pl{transform:rotate(45deg)}
+.js .pain:not(.open) .fix{display:none}
+.fix{padding:0 clamp(16px,1.6vw,22px) 20px}
+.pain.open .fix{animation:down .45s var(--ease)}
+.fx{color:var(--gold);font-weight:620;font-size:1rem;line-height:1.45}
+.fx-demo{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:16px}
+.mini{width:min(118px,46%);aspect-ratio:9/19.5;padding:4px;border-radius:20px;background:linear-gradient(160deg,#2a2833,#121118);box-shadow:0 0 0 1px #3a3746 inset,0 22px 40px -18px #000}
+.mini .scr{height:100%;border-radius:16px}
+.mini video{object-position:top}
+html:not(.js) .mini{display:none}
+.fx-cap{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;font-size:.92rem}
+.fx-cap b{font-weight:700}
+.fx-cap a{color:var(--gold);font-weight:650;display:inline-flex;align-items:center;min-height:44px}
+.fx-more{font-size:.9rem}
+.fx-more a{color:var(--ink);display:inline-flex;align-items:center;min-height:44px;text-decoration-color:var(--gold)}
+.fx .cc,.fix .cc{margin-top:2px;color:var(--dim);font-size:.78rem;line-height:1.45;font-weight:400}
+.fix .cc a{color:var(--ink-2)}
+.pains-note{margin-top:18px;color:var(--dim);font-size:.9rem}
+.pains-note a{color:var(--ink-2);display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:1100px){.pains{grid-template-columns:1fr;max-width:640px}.fx-demo{flex-direction:row;align-items:flex-end}.mini{width:112px;flex:none}}
+@media (max-width:600px){.pains{grid-template-columns:1fr;gap:12px}.pain:nth-child(n){transform:none}.pain button{min-height:72px;padding:18px 16px 14px}}
+
 /* Arbeiten */
 .works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(26px,3vw,40px)}
 .work{display:flex;flex-direction:column;text-decoration:none;color:inherit}
 .frame{position:relative;margin:0;padding:8px;border-radius:4px;background:var(--raised);box-shadow:0 0 0 1px var(--line),0 40px 70px -40px #000}
 .frame::before,.sheet::before,.slip::before{content:"";position:absolute;left:0;right:0;top:-4px;height:8px;background:radial-gradient(circle at 8px 4px,var(--ground) 3.2px,transparent 3.7px) 0 0/16px 8px repeat-x;pointer-events:none}
-.frame img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:2px;transition:transform 1s var(--ease)}
-.frame .clip{overflow:hidden;border-radius:2px}
-.work:hover .frame img{transform:scale(1.035)}
+.frame img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;border-radius:2px;transition:transform 1s var(--ease)}
+.frame .clip{position:relative;overflow:hidden;border-radius:2px}
+.frame .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .7s var(--ease),transform 1s var(--ease)}
+.frame .clip video.on{opacity:1}
+.work:hover .frame img,.work:hover .frame .clip video{transform:scale(1.035)}
 .frame .mark{position:absolute;left:18px;bottom:18px;padding:5px 11px;border-radius:999px;background:rgb(11 10 16 / .86);color:var(--ink);font-size:.8rem;font-weight:650}
 .frame .stamp-s{position:absolute;right:16px;top:18px;background:rgb(11 10 16 / .7)}
 .work .br{margin-top:16px;color:var(--dim);font-size:.88rem}
@@ -228,9 +265,16 @@ html:not(.js) .chips,html:not(.js) .ctl,html:not(.js) .flipline{display:none}
 
 /* Person + Ablauf */
 .me{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,96px);align-items:start}
-.me .who{display:flex;gap:18px;align-items:center;margin-top:22px}
-.me .who img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 1px rgb(244 191 95 / .5),0 4px 10px -4px rgb(0 0 0 / .8)}
+.me .who{display:flex;gap:clamp(18px,2.4vw,30px);align-items:center;margin-top:26px}
 .me .txt{margin-top:18px;color:var(--ink-2);max-width:46ch;font-size:1.05rem}
+/* Fotozettel: Platz für Jasons echtes Foto (assets/brand/jason.webp), bis dahin das runde Gold-Logo */
+.por{position:relative;flex:none;width:clamp(120px,13vw,172px);margin:0;padding:7px 7px 9px;border-radius:4px;background:var(--raised);box-shadow:0 0 0 1px var(--line),0 30px 50px -30px #000;transform:rotate(-2deg)}
+.por::before{content:"";position:absolute;left:0;right:0;top:-4px;height:8px;background:radial-gradient(circle at 8px 4px,var(--ground) 3.2px,transparent 3.7px) 0 0/16px 8px repeat-x;pointer-events:none}
+.por > img,.por-ph{display:block;width:100%;aspect-ratio:4/5;border-radius:2px;object-fit:cover}
+.por-ph{display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 45%,rgb(244 191 95 / .14),transparent 72%) var(--carbon)}
+.por-ph img{width:56%;height:auto;border-radius:50%;box-shadow:0 0 0 1px rgb(244 191 95 / .5),0 12px 24px -10px #000}
+.por figcaption{padding-top:8px;font-size:.84rem;line-height:1.3;color:var(--dim)}
+.por figcaption b{display:block;color:var(--ink);font-weight:700;font-size:.92rem}
 .me .btn{margin-top:22px}
 .steps{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .steps li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:4px 20px;padding:clamp(18px,2.2vw,28px) 0;border-bottom:1px solid var(--line)}
@@ -238,7 +282,19 @@ html:not(.js) .chips,html:not(.js) .ctl,html:not(.js) .flipline{display:none}
 .steps b{display:block;font-size:clamp(1.15rem,1.05rem + .4vw,1.4rem);font-weight:700;letter-spacing:-.015em;line-height:1.2}
 .steps span{display:block;margin-top:4px;color:var(--ink-2);font-size:.98rem}
 @media (max-width:900px){.me{grid-template-columns:1fr}}
-@media (max-width:520px){.me .who{align-items:flex-start;gap:14px}.me .who img{width:44px;height:44px;margin-top:4px}.me .txt{font-size:1rem}}
+@media (max-width:520px){.me .who{align-items:flex-start;gap:16px}.por{width:108px}.me .txt{font-size:1rem}}
+
+/* Register nach Ort und Thema */
+.reg{padding-block:clamp(36px,4.5vw,64px)}
+.idx{list-style:none;margin:clamp(22px,3vw,34px) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto);grid-auto-flow:column;column-gap:clamp(28px,5vw,80px);border-top:2px solid var(--ink)}
+.idx a{display:flex;align-items:baseline;gap:12px;min-height:58px;padding:16px 0 12px;border-bottom:1px solid var(--line);text-decoration:none}
+.idx .t{font-weight:680;font-size:clamp(1.08rem,1rem + .35vw,1.3rem);letter-spacing:-.015em;line-height:1.25;transition:color .2s}
+.idx .dots{flex:1;min-width:20px;height:.9em;border-bottom:2px dotted #4a4860}
+.idx .k{color:var(--dim);font-size:.84rem;white-space:nowrap}
+.idx svg{flex:none;width:18px;height:18px;align-self:center;color:var(--gold);transition:transform .3s var(--ease)}
+.idx a:hover .t{color:var(--gold)}
+.idx a:hover svg{transform:translateX(4px)}
+@media (max-width:760px){.idx{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}.idx a{min-height:54px;padding:14px 0 10px}}
 @media (max-width:520px){.steps li{grid-template-columns:5.6rem minmax(0,1fr);gap:4px 12px}.steps span{font-size:.94rem}}
 
 /* Fragen */
@@ -415,14 +471,60 @@ footer{padding:clamp(36px,4vw,56px) 0 20px;border-top:1px solid var(--line);colo
     <div class="shd"><h2>Jede Branche bekommt <span class="g">eine eigene Idee.</span></h2>
     <p class="intro">Der Dachdecker zeigt sein Dach im Schnitt, der Elektrobetrieb rechnet den Sonnenertrag vor, die Bäckerei zeigt, was gerade im Regal liegt. Welche Idee zu Ihrem Betrieb passt, besprechen wir, bevor ich anfange.</p></div>
     <div class="works">
-      <a class="work rv" href="arbeiten/gratlinie/"><figure class="frame"><div class="clip"><img src="assets/work/gratlinie-desk.webp" alt="Demo-Website Gratlinie Bedachungen: Dachaufbau als Zeichnung" width="1200" height="750" loading="lazy"></div><span class="stamp-s">DEMO</span><span class="mark">Dach im Schnitt</span></figure><span class="br">Dachdecker</span><h3>Gratlinie Bedachungen</h3><p>Das Dach baut sich beim Scrollen auf.</p><span class="go">Demo ansehen</span></a>
-      <a class="work rv" href="arbeiten/hellwatt/"><figure class="frame"><div class="clip"><img src="assets/work/hellwatt-desk.webp" alt="Demo-Website Hellwatt Elektro und Solar mit Sonnenrechner" width="1200" height="750" loading="lazy"></div><span class="stamp-s">DEMO</span><span class="mark">Sonnenrechner</span></figure><span class="br">Elektro &amp; Photovoltaik</span><h3>Hellwatt Elektro &amp; Solar</h3><p>Dachfläche wählen, das Haus zeigt den Ertrag.</p><span class="go">Demo ansehen</span></a>
-      <a class="work rv" href="arbeiten/krustenglueck/"><figure class="frame"><div class="clip"><img src="assets/work/krustenglueck-desk.webp" alt="Demo-Website Krustenglück Backstube mit Ofenplan" width="1200" height="750" loading="lazy"></div><span class="stamp-s">DEMO</span><span class="mark">Ofenplan live</span></figure><span class="br">Bäckerei</span><h3>Krustenglück Backstube</h3><p>Zeigt nach Uhrzeit, was im Regal liegt.</p><span class="go">Demo ansehen</span></a>
+      <a class="work rv" href="arbeiten/gratlinie/"><figure class="frame"><div class="clip"><img src="assets/work/gratlinie-desk.webp" alt="Demo-Website Gratlinie Bedachungen: Dachaufbau als Zeichnung" width="1200" height="750" loading="lazy"><video muted playsinline loop preload="none" data-src="assets/show/gratlinie-kurz.mp4" aria-hidden="true" tabindex="-1"></video></div><span class="stamp-s">DEMO</span><span class="mark">Dach im Schnitt</span></figure><span class="br">Dachdecker</span><h3>Gratlinie Bedachungen</h3><p>Das Dach baut sich beim Scrollen auf.</p><span class="go">Demo ansehen</span></a>
+      <a class="work rv" href="arbeiten/hellwatt/"><figure class="frame"><div class="clip"><img src="assets/work/hellwatt-desk.webp" alt="Demo-Website Hellwatt Elektro und Solar mit Sonnenrechner" width="1200" height="750" loading="lazy"><video muted playsinline loop preload="none" data-src="assets/show/hellwatt-kurz.mp4" aria-hidden="true" tabindex="-1"></video></div><span class="stamp-s">DEMO</span><span class="mark">Sonnenrechner</span></figure><span class="br">Elektro &amp; Photovoltaik</span><h3>Hellwatt Elektro &amp; Solar</h3><p>Dachfläche wählen, das Haus zeigt den Ertrag.</p><span class="go">Demo ansehen</span></a>
+      <a class="work rv" href="arbeiten/krustenglueck/"><figure class="frame"><div class="clip"><img src="assets/work/krustenglueck-desk.webp" alt="Demo-Website Krustenglück Backstube mit Ofenplan" width="1200" height="750" loading="lazy"><video muted playsinline loop preload="none" data-src="assets/show/krustenglueck-kurz.mp4" aria-hidden="true" tabindex="-1"></video></div><span class="stamp-s">DEMO</span><span class="mark">Ofenplan live</span></figure><span class="br">Bäckerei</span><h3>Krustenglück Backstube</h3><p>Zeigt nach Uhrzeit, was im Regal liegt.</p><span class="go">Demo ansehen</span></a>
     </div>
     <div class="works-foot">
       <a class="btn btn-o" href="/arbeiten/">Alle Arbeiten ansehen</a>
       <p>Die Betriebe in diesen Demos sind erfunden, die Fotos KI-generiert. <a href="#bildnachweise">Bildnachweise</a></p>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="kennen" aria-labelledby="kennen-h">
+  <div class="wrap">
+    <div class="shd"><h2 id="kennen-h">Drei Anliegen, <span class="g">drei Demos.</span></h2>
+    <p class="intro">Tippen Sie auf ein Anliegen. Darunter steht, was ich dafür baue, und die Demo, in der Sie es ansehen können.</p></div>
+    <ul class="pains">
+      <li class="pain rv">
+        <h3><button type="button" aria-expanded="false" aria-controls="fix-1"><span><span class="pb">Noch keine eigene Website</span></span><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button></h3>
+        <div class="fix" id="fix-1">
+          <p class="fx">Eine Seite mit Leistungen, Preisen, Öffnungszeiten und Anruf-Knopf. Die Visitenkarte kostet ab 350&nbsp;€.</p>
+          <div class="fx-demo">
+            <div class="mini"><div class="scr"><video muted playsinline loop preload="none" data-src="assets/show/salon-muster-m-kurz.mp4" data-poster="assets/show/salon-muster-m-p.webp" aria-label="Demo Salon Muster auf dem Handy"></video></div></div>
+            <p class="fx-cap"><span class="stamp-s">DEMO</span><b>Salon Muster</b><a href="arbeiten/salon-muster/">Demo ansehen</a></p>
+          </div>
+        </div>
+      </li>
+      <li class="pain rv">
+        <h3><button type="button" aria-expanded="false" aria-controls="fix-2"><span><span class="pb">Bei Google stimmen die Öffnungszeiten nicht</span></span><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button></h3>
+        <div class="fix" id="fix-2">
+          <p class="fx">Ich richte Ihr Google-Profil ein und verknüpfe es mit der Website. Dann stehen bei Google und auf der Website dieselben Zeiten.</p>
+          <div class="fx-demo">
+            <div class="mini"><div class="scr"><video muted playsinline loop preload="none" data-src="assets/show/krustenglueck-m-kurz.mp4" data-poster="assets/show/krustenglueck-m-p.webp" aria-label="Demo Krustenglück Backstube auf dem Handy"></video></div></div>
+            <div>
+              <p class="fx-cap"><span class="stamp-s">DEMO</span><b>Krustenglück Backstube</b><a href="arbeiten/krustenglueck/">Demo ansehen</a></p>
+              <p class="fx-more"><a href="/google-unternehmensprofil-einrichten/">So richte ich das Profil ein</a></p>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="pain rv">
+        <h3><button type="button" aria-expanded="false" aria-controls="fix-3"><span><span class="pb">Anfragen kommen nur per Telefon</span></span><span class="pl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></button></h3>
+        <div class="fix" id="fix-3">
+          <p class="fx">Ein Formular, das gleich die richtigen Fragen stellt. In der Werkstatt-Demo sehen Kunden freie Termine und schreiben gezielt.</p>
+          <div class="fx-demo">
+            <div class="mini"><div class="scr"><video muted playsinline loop preload="none" data-src="assets/show/kfz-muster-m-kurz.mp4" data-poster="assets/show/kfz-muster-m-p.webp" aria-label="Demo Kfz Muster auf dem Handy"></video></div></div>
+            <div>
+              <p class="fx-cap"><span class="stamp-s">DEMO</span><b>Kfz Muster</b><a href="arbeiten/kfz-muster/">Demo ansehen</a></p>
+              <p class="cc">Ein Foto in dieser Demo ist echt: Shixart1985, <a href="https://commons.wikimedia.org/wiki/File:Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.de" rel="noopener">CC BY 2.0</a>, bearbeitet.</p>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <p class="pains-note">Die Betriebe in diesen Demos sind erfunden, die Fotos KI-generiert. <a href="#bildnachweise">Bildnachweise</a></p>
   </div>
 </section>
 
@@ -458,7 +560,15 @@ footer{padding:clamp(36px,4vw,56px) 0 20px;border-top:1px solid var(--line);colo
   <div class="wrap me">
     <div>
       <h2>Von der Anfrage <span class="g">bis online.</span></h2>
-      <div class="who"><img src="assets/brand/nuvora-n-128.webp" alt="" width="64" height="64"><p class="txt" style="margin:0">Ich bin Jason Mohri und baue NUVORA Studio allein auf, von Burbach aus. Wenn Sie anrufen oder schreiben, antworte ich selbst. Vorschau, Texte und Technik kommen von mir.</p></div>
+      <div class="who">
+        <figure class="por">
+          <!-- Foto von Jason: Sobald assets/brand/jason.webp da ist (echtes Foto, Hochformat 4:5, ca. 640 x 800 px, WebP),
+               die img-Zeile hier einkommentieren, den Block .por-ph darunter löschen und die Bildunterschrift wieder auf <b>Jason Mohri</b>aus Burbach setzen. Kein KI-Gesicht, kein Stockfoto.
+          <img src="assets/brand/jason.webp" alt="Jason Mohri, Inhaber von NUVORA Studio" width="640" height="800" loading="lazy"> -->
+          <div class="por-ph"><img src="assets/brand/nuvora-logo-240.webp" alt="" width="240" height="240" loading="lazy"></div>
+          <figcaption><b>NUVORA Studio</b>aus Burbach</figcaption>
+        </figure>
+        <p class="txt" style="margin:0">Ich bin Jason Mohri und baue NUVORA Studio allein auf, von Burbach aus. Wenn Sie anrufen oder schreiben, antworte ich selbst. Vorschau, Texte und Technik kommen von mir.</p></div>
       <a class="btn btn-o" href="tel:+4927364279901">02736 4279901 anrufen</a>
     </div>
     <ol class="steps">
@@ -476,6 +586,21 @@ footer{padding:clamp(36px,4vw,56px) 0 20px;border-top:1px solid var(--line);colo
       <p class="say">Die Zahl ist klein, weil ich noch am Anfang stehe. Jede Bewertung können Sie bei Google selbst nachlesen.</p>
       <a class="tl" href="https://maps.google.com/?cid=6314692697040117239" rel="noopener">Bewertungen bei Google lesen</a>
     </div>
+  </div>
+</section>
+
+<section class="sec reg top-rule" id="register" aria-labelledby="register-h">
+  <div class="wrap">
+    <div class="shd"><h2 id="register-h">Nachschlagen nach <span class="g">Ort und Thema.</span></h2>
+    <p class="intro">Hier finden Sie die Seite zu Ihrem Ort und zwei Ratgeber: was eine Website kostet und wie das Google-Profil richtig eingerichtet wird.</p></div>
+    <ul class="idx">
+      <li><a href="/google-unternehmensprofil-einrichten/"><span class="t">Google-Profil einrichten</span><span class="dots" aria-hidden="true"></span><span class="k">Ratgeber</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="/webdesign-haiger-dillenburg/"><span class="t">Haiger &amp; Dillenburg</span><span class="dots" aria-hidden="true"></span><span class="k">Ort</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="/webdesign-siegen/"><span class="t">Siegen &amp; Siegerland</span><span class="dots" aria-hidden="true"></span><span class="k">Ort</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="/was-kostet-eine-website/"><span class="t">Was kostet eine Website?</span><span class="dots" aria-hidden="true"></span><span class="k">Ratgeber</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="/webdesign-burbach/"><span class="t">Webdesign Burbach</span><span class="dots" aria-hidden="true"></span><span class="k">Ort</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="/webdesign-westerwald/"><span class="t">Westerwald &amp; Rennerod</span><span class="dots" aria-hidden="true"></span><span class="k">Ort</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
@@ -704,6 +829,41 @@ $("#edit").addEventListener("click", () => { slip.classList.remove("stamped"); s
   document.addEventListener("visibilitychange", () => (document.hidden ? stop() : play()));
   new IntersectionObserver(([e]) => { vis = e.isIntersecting; if (vis) { load(); play(); } else stop(); }, { threshold: 0.3 }).observe(q(".desk"));
   setPP();
+})();
+</script>
+<script>
+/* Kurzclips (Arbeiten) und Handy-Clips (Drei Anliegen):
+   Quelle erst setzen, wenn der Clip zu sehen ist; Schleife nur solange sichtbar, sonst Pause.
+   Unter reduced-motion oder Datensparmodus: nur Standbild. */
+(() => {
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches || !!(navigator.connection && navigator.connection.saveData);
+  const vids = [];
+  const run = v => {
+    if (still || !v._want || !v._vis || document.hidden) { v.pause(); return; }
+    if (!v.getAttribute("src")) v.src = v.dataset.src;
+    const p = v.play(); if (p) p.catch(() => {});
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => { e.target._vis = e.isIntersecting; run(e.target); }), { threshold: 0.35 });
+  const watch = (v, want) => { v._want = want; v._vis = false; vids.push(v); io.observe(v); };
+
+  document.querySelectorAll(".works .clip video").forEach(v => {
+    v.addEventListener("playing", () => v.classList.add("on"));
+    watch(v, true);
+  });
+
+  document.querySelectorAll(".pain").forEach(li => {
+    const b = li.querySelector("button"), v = li.querySelector("video");
+    watch(v, false);
+    b.addEventListener("click", () => {
+      const open = b.getAttribute("aria-expanded") !== "true";
+      b.setAttribute("aria-expanded", open);
+      li.classList.toggle("open", open);
+      if (open && !v.poster) v.poster = v.dataset.poster;
+      v._want = open; run(v);
+    });
+  });
+
+  document.addEventListener("visibilitychange", () => vids.forEach(run));
 })();
 </script>
 </body>

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arbeiten &amp; Demos | NUVORA Studio Burbach</title>
 <meta name="description" content="Demo-Websites von NUVORA Studio aus Burbach: Dachdecker, Elektro, Bäckerei, Maler, Kfz, Friseur und Onlineshop, jede mit eigener Idee. Die Vorschau für Ihren Betrieb ist gratis.">
-<meta name="theme-color" content="#f5efe4">
+<meta name="theme-color" content="#0b0a10">
 <link rel="canonical" href="https://web.nuvora-studio.com/arbeiten/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
@@ -13,253 +13,353 @@
 <meta property="og:description" content="Demo-Websites von NUVORA Studio aus Burbach: Dachdecker, Elektro, Bäckerei, Maler, Kfz, Friseur und Onlineshop, jede mit eigener Idee. Die Vorschau für Ihren Betrieb ist gratis.">
 <meta property="og:image" content="https://web.nuvora-studio.com/assets/show/gratlinie-p.webp">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/favicon-96.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/bricolage-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NUVORA Studio Webdesign", "item": "https://web.nuvora-studio.com/"}, {"@type": "ListItem", "position": 2, "name": "Arbeiten & Demos", "item": "https://web.nuvora-studio.com/arbeiten/"}]}, {"@type": "CollectionPage", "@id": "https://web.nuvora-studio.com/arbeiten/", "url": "https://web.nuvora-studio.com/arbeiten/", "name": "Arbeiten & Demos | NUVORA Studio Burbach", "description": "Demo-Websites von NUVORA Studio aus Burbach: Dachdecker, Elektro, Bäckerei, Maler, Kfz, Friseur und Onlineshop, jede mit eigener Idee. Die Vorschau für Ihren Betrieb ist gratis.", "inLanguage": "de-DE", "isPartOf": {"@type": "WebSite", "url": "https://web.nuvora-studio.com/", "name": "NUVORA Studio"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 7, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://web.nuvora-studio.com/arbeiten/gratlinie/", "name": "Gratlinie Bedachungen (Demo, Dachdecker)"}, {"@type": "ListItem", "position": 2, "url": "https://web.nuvora-studio.com/arbeiten/hellwatt/", "name": "Hellwatt Elektro & Solar (Demo, Elektro und Photovoltaik)"}, {"@type": "ListItem", "position": 3, "url": "https://web.nuvora-studio.com/arbeiten/krustenglueck/", "name": "Krustenglück Backstube (Demo, Bäckerei)"}, {"@type": "ListItem", "position": 4, "url": "https://web.nuvora-studio.com/arbeiten/farbkante/", "name": "Farbkante Malerwerkstatt (Demo, Maler)"}, {"@type": "ListItem", "position": 5, "url": "https://web.nuvora-studio.com/arbeiten/kfz-muster/", "name": "Kfz Muster (Demo, Kfz-Meisterbetrieb)"}, {"@type": "ListItem", "position": 6, "url": "https://web.nuvora-studio.com/arbeiten/salon-muster/", "name": "Salon Muster (Demo, Barber und Hairlounge)"}, {"@type": "ListItem", "position": 7, "url": "https://web.nuvora-studio.com/arbeiten/full-clean/", "name": "Full Clean (Demo, Onlineshop)"}]}}]}</script>
 <style>
 @font-face{font-family:"Bricolage";src:url(../assets/fonts/bricolage-latin-wght.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Bricolage";src:url(../assets/fonts/bricolage-latin-ext-wght.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-:root{--paper:#f5efe4;--paper-2:#ebe2d2;--card:#fffcf6;--ink:#17140f;--ink-2:#4f483d;--muted:#6a6256;--line:#e1d6c3;--line-2:#cdbfa7;--gold:#f2b84b;--gold-hi:#f7c869;--gold-ink:#8a5d0e;--stage:#100e0b;--stage-line:#34302a;--font:"Bricolage","Segoe UI",system-ui,sans-serif;--gutter:clamp(16px,4vw,48px)}
+:root{--ground:#0b0a10;--sheet:#14131b;--raised:#1b1a24;--carbon:#101024;--rule:#2a2c5e;--line:#2c2a36;--ink:#f6f1ea;--ink-2:#c9c2d2;--dim:#958ea3;--gold:#f4bf5f;--gold-hi:#f8cc78;--rose:#ff4a6e;--font:"Bricolage","Segoe UI",system-ui,sans-serif;--gutter:clamp(16px,4vw,56px);--max:1240px;--ease:cubic-bezier(.16,1,.3,1);color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16.5px;line-height:1.65;overflow-x:hidden}
-:focus-visible{outline:2.5px solid var(--gold-ink);outline-offset:3px;border-radius:6px}
+html{-webkit-text-size-adjust:100%;scrollbar-color:#3a3746 var(--ground)}
+html:has(dialog[open]){overflow:hidden}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--font);font-size:clamp(1rem,.96rem + .22vw,1.0625rem);line-height:1.6;overflow-x:clip}
+::selection{background:var(--gold);color:var(--ground)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
 img,video{max-width:100%;display:block}
-a{color:inherit}
-h1,h2,h3{margin:0;font-weight:760;letter-spacing:-.03em;line-height:1.02}
-.wrap{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter)}
-.top{position:sticky;top:0;z-index:20;background:rgb(245 239 228 / .92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:22px;height:70px}
-.logo{display:flex;align-items:center;gap:12px;min-height:44px;text-decoration:none;margin-right:auto}
-.logo svg{width:36px;height:36px}
-.logo .av{width:36px;height:36px;flex:none;display:block;border-radius:50%;box-shadow:0 0 0 1px rgb(233 184 102 / .55)}
-.logo b{display:block;font-weight:800;letter-spacing:.14em;font-size:.92rem;line-height:1}
-.logo small{display:block;font-weight:600;letter-spacing:.34em;font-size:.55rem;color:var(--muted);margin-top:4px}
-.top a.l{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:550;font-size:.93rem;color:var(--ink-2)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:inherit;font-weight:650;font-size:.95rem;text-decoration:none;border:0;cursor:pointer}
-.btn svg{width:18px;height:18px}
-.btn-g{background:var(--gold);color:var(--ink)}.btn-g:hover{background:var(--gold-hi)}
-.btn-o{box-shadow:inset 0 0 0 1.5px var(--line-2);color:var(--ink)}.btn-o:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
-@media (max-width:700px){.top a.l{display:none}.top .btn{min-height:44px;padding:0 16px;font-size:.88rem}}
-.crumb{margin:28px 0 0;font-size:.88rem;color:var(--muted)}
-.crumb a{color:var(--ink-2)}
-.head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px 56px;align-items:end;margin:18px 0 clamp(26px,3vw,40px)}
-.head h1{font-size:clamp(2.6rem,1.2rem + 4.4vw,5rem);letter-spacing:-.045em}
-.idea{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;padding:7px 14px;border-radius:999px;background:var(--ink);color:#fff;font-size:.85rem;font-weight:650}
-.idea i{width:9px;height:9px;border-radius:50%;background:var(--dot)}
-.facts{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:0;font-size:.95rem}
-.facts dt{color:var(--muted)}.facts dd{margin:0;font-weight:600}
-.lead{font-size:clamp(1.08rem,1rem + .4vw,1.3rem);color:var(--ink-2);max-width:60ch;margin:0 0 clamp(28px,4vw,48px)}
-.stage{background:radial-gradient(80% 70% at 50% 35%,#2a2116 0%,var(--stage) 70%);border-radius:28px;padding:clamp(18px,3vw,40px) clamp(14px,3vw,40px) clamp(22px,3vw,40px)}
-.sc{position:relative;max-width:980px;margin:0 auto;padding-bottom:clamp(18px,2.6vw,32px)}
-.lap{width:84%;margin:0 auto;padding:clamp(5px,.8vw,10px);border-radius:clamp(12px,1.5vw,18px) clamp(12px,1.5vw,18px) 4px 4px;background:#0b0a08;box-shadow:0 0 0 1px var(--stage-line),0 40px 70px -40px #000}
-.scr{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}
-.scr video,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.ph video{object-position:top}
-.base{width:92%;height:clamp(9px,1.2vw,14px);margin:0 auto;border-radius:2px 2px 16px 16px;background:linear-gradient(#3a352d,#1b1814);box-shadow:0 0 0 1px var(--stage-line)}
-.ph{position:absolute;right:1%;bottom:0;width:clamp(84px,17%,160px);aspect-ratio:9/19.5;padding:clamp(4px,.5vw,6px);border-radius:clamp(16px,2.2vw,28px);background:#22201b;box-shadow:0 0 0 1px var(--stage-line),0 24px 50px -18px #000}
-.ph div{position:relative;width:100%;height:100%;border-radius:clamp(12px,1.8vw,22px);overflow:hidden;background:#000}
-.cap{margin:14px 0 0;text-align:center;color:#a49b8c;font-size:.85rem}
-@media (max-width:640px){.lap,.base{display:none}.sc{display:flex;justify-content:center}.ph{position:relative;right:auto;width:min(62vw,250px);border-radius:32px;padding:7px}.ph div{border-radius:26px}}
-.sec{padding-block:clamp(56px,7vw,96px)}
-.kann{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;margin:28px 0 0;padding:0}
-.kann li{padding:22px;border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-weight:600}
-.kann li::before{content:"";display:block;width:28px;height:6px;border-radius:3px;background:var(--dot);margin-bottom:16px}
-.kann + p{margin:20px 0 0;color:var(--ink-2)}
-h2{font-size:clamp(1.9rem,1.2rem + 2.2vw,3rem)}
-.cta{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:20px 40px;align-items:center;padding:clamp(26px,4vw,48px);border-radius:28px;background:var(--gold)}
-.cta p{margin:12px 0 0;color:#3a2a0a;max-width:52ch}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+h1,h2,h3{margin:0;font-weight:760;letter-spacing:-.03em;line-height:1;text-wrap:balance}
+p{margin:0}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.skip{position:absolute;left:12px;top:-60px;z-index:60;padding:10px 16px;border-radius:4px;background:var(--gold);color:var(--ground);font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;font:inherit;font-weight:650;font-size:1rem;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s,box-shadow .2s,transform .3s var(--ease)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-g{background:var(--gold);color:var(--ground);box-shadow:0 10px 24px -12px rgb(0 0 0 / .9)}
+.btn-g:hover{background:var(--gold-hi);transform:translateY(-1px)}
+.btn-o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px #3d3a49}
+.btn-o:hover{box-shadow:inset 0 0 0 1px var(--ink-2)}
+.btn:active{transform:translateY(1px)}
+.top{position:sticky;top:0;z-index:40;background:rgb(11 10 16 / .86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);height:66px}
+.logo{display:flex;align-items:center;gap:12px;min-height:44px;margin-right:auto;text-decoration:none}
+.logo img{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 1px rgb(244 191 95 / .5)}
+.logo b{font-weight:800;letter-spacing:.16em;font-size:.92rem}
+.logo b span{font-weight:600;color:var(--dim);letter-spacing:.3em;margin-left:.4em}
+.menu{display:flex;gap:26px}
+.menu a{text-decoration:none;color:var(--ink-2);font-weight:550;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
+.menu a:hover,.menu a[aria-current]{color:var(--ink)}
+.top .btn{min-height:44px;padding:0 20px;font-size:.92rem}
+@media (max-width:820px){.menu{display:none}.logo b span{display:none}}
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin:18px 0 0;font-size:.88rem;color:var(--dim)}
+.crumb a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-inline:6px;color:var(--ink-2)}
+.crumb a:first-child{margin-left:-6px}
+.crumb a:hover{color:var(--gold)}
+.stamp-s{display:inline-block;padding:2px 8px;border:1.5px solid var(--rose);border-radius:5px;color:var(--rose);font-size:.7rem;font-weight:800;letter-spacing:.08em;transform:rotate(-4deg)}
+.idea{display:inline-flex;align-items:center;gap:9px;color:var(--ink-2);font-size:.92rem;font-weight:600}
+.idea i{width:9px;height:9px;border-radius:50%;background:var(--dot,var(--gold));box-shadow:0 0 0 3px rgb(255 255 255 / .06)}
+/* Papier: Blatt mit Perforation oben */
+.frame{position:relative;margin:0;padding:8px;border-radius:4px;background:var(--raised);box-shadow:0 0 0 1px var(--line),0 40px 70px -40px #000}
+.frame::before,.sheet::before{content:"";position:absolute;left:0;right:0;top:-4px;height:8px;background:radial-gradient(circle at 8px 4px,var(--ground) 3.2px,transparent 3.7px) 0 0/16px 8px repeat-x;pointer-events:none}
+.sheet{position:relative;border-radius:4px;background:var(--sheet);box-shadow:0 1px 0 rgb(255 255 255 / .05) inset,0 40px 80px -30px rgb(0 0 0 / .9),0 18px 30px -18px rgb(0 0 0 / .8)}
+.shead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:10px;border-bottom:2px solid var(--ink);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.shead b{color:var(--ink);font-weight:700}
+/* Gerätepaar */
+.desk{position:relative;padding:0 0 clamp(14px,2vw,26px)}
+.lap{width:86%;padding:clamp(5px,.7vw,9px);border-radius:14px 14px 4px 4px;background:#08070c;box-shadow:0 0 0 1px #3a3746 inset,0 50px 90px -40px #000}
+.scr{position:relative;overflow:hidden;background:#000}
+.lap .scr{aspect-ratio:16/9;border-radius:5px}
+.scr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.base{width:94%;margin-left:-4%;height:clamp(9px,1.1vw,13px);border-radius:2px 2px 14px 14px;background:linear-gradient(#34313f,#17161e);box-shadow:0 0 0 1px #3a3746 inset}
+.phone{position:absolute;right:0;bottom:0;width:clamp(84px,21%,170px);aspect-ratio:9/19.5;padding:clamp(4px,.5vw,6px);border-radius:clamp(16px,2.4vw,30px);background:linear-gradient(160deg,#2a2833,#121118);box-shadow:0 0 0 1px #3a3746 inset,0 30px 60px -20px #000}
+.phone .scr{height:100%;border-radius:clamp(12px,2vw,24px)}
+.phone video{object-position:top}
+.nur-klein{display:none}
+@media (max-width:640px){.nur-klein{display:inline}.nur-gross{display:none}.desk .lap,.desk .base{display:none}.desk{display:flex;justify-content:center;padding-bottom:4px}.phone{position:relative;width:min(56vw,220px);border-radius:30px;padding:6px}.phone .scr{border-radius:24px}}
+.sec{padding-block:clamp(48px,6vw,88px)}
+.sec h2,.cta h2{font-size:clamp(2rem,1.25rem + 2.5vw,3.2rem);max-width:18ch}
+.note,.quellen{margin-top:14px;color:var(--dim);font-size:.84rem;line-height:1.55;max-width:92ch}
+.note a,.quellen a{color:var(--ink-2)}
+.quellen{display:grid;gap:8px}
+.cta{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:22px 48px;align-items:center;padding:clamp(28px,4vw,52px) clamp(20px,4vw,52px)}
+.cta p{margin-top:14px;color:var(--ink-2);max-width:56ch}
 .cta .btns{display:flex;flex-wrap:wrap;gap:10px}
-.cta .btn-d{background:var(--ink);color:var(--paper)}
-.cta .btn-o{box-shadow:inset 0 0 0 1.5px rgb(23 20 15 / .45)}
-.nav2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:clamp(36px,5vw,56px)}
-.nav2 a{display:block;padding:20px 22px;border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none}
-.nav2 a:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
-.nav2 small{display:block;color:var(--muted);font-size:.82rem}
-.nav2 b{font-size:1.15rem;letter-spacing:-.02em}
-.nav2 a:last-child{text-align:right}
-.note{margin:28px 0 0;color:var(--muted);font-size:.84rem;max-width:80ch}
-footer{margin-top:clamp(48px,6vw,80px);padding:26px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
-footer nav{display:flex;gap:18px}
-footer nav a{display:inline-flex;align-items:center;min-height:44px}
-@media (max-width:900px){.head{grid-template-columns:1fr}.kann{grid-template-columns:1fr 1fr}.cta{grid-template-columns:1fr}}
-@media (max-width:520px){.kann,.nav2{grid-template-columns:1fr}.nav2 a:last-child{text-align:left}}
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:18px 56px;align-items:end;margin:18px 0 clamp(22px,3vw,34px)}
-.intro h1{font-size:clamp(2.6rem,1.2rem + 4.4vw,5rem);letter-spacing:-.045em}
-.intro p{margin:0;color:var(--ink-2);font-size:clamp(1.02rem,.98rem + .3vw,1.2rem);max-width:52ch}
-.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 0;border-block:1px solid var(--line)}
-.filter{display:flex;flex-wrap:wrap;gap:8px}
+.num{font-variant-numeric:tabular-nums lining-nums;color:var(--gold);font-weight:700}
+footer{margin-top:clamp(56px,7vw,96px);padding:24px 0 30px;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}
+footer nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink-2)}
+footer nav a:hover{color:var(--gold)}
+@media (max-width:900px){.cta{grid-template-columns:1fr}}
+@media (max-width:520px){.cta .btns .btn{width:100%}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:18px clamp(32px,5vw,80px);align-items:end;margin:14px 0 clamp(24px,3vw,36px)}
+.intro h1{font-size:clamp(2.6rem,1rem + 4.2vw,4.8rem);font-weight:780;letter-spacing:-.04em;line-height:.94}
+.intro p{color:var(--ink-2);font-size:clamp(1.02rem,.98rem + .3vw,1.2rem);max-width:52ch}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.filter{display:flex;flex-wrap:wrap;gap:6px}
 .filter[hidden]{display:none}
-.filter button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line-2);font:inherit;font-weight:600;font-size:.92rem;color:var(--ink);cursor:pointer}
-.filter button:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
-.filter button[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:none}
-.filter .n{font-size:.78rem;font-weight:700;font-variant-numeric:tabular-nums;min-width:22px;padding:1px 7px;border-radius:999px;background:var(--paper-2);color:var(--ink-2);text-align:center}
-.filter button[aria-pressed="true"] .n{background:var(--gold);color:var(--ink)}
-.hint{margin:0 0 0 auto;font-size:.84rem;color:var(--muted)}
-.hint b{color:var(--ink-2);font-weight:650}
-.demos{list-style:none;margin:clamp(22px,3vw,36px) 0 0;padding:0;display:grid;gap:clamp(18px,2.4vw,28px)}
-.demo{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:center;padding:clamp(12px,1.6vw,18px);border-radius:26px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}
-.demo.rechts{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.demo.rechts .media{order:2}
-.demo:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
-.demo[hidden]{display:none}
-.media{position:relative;border-radius:18px;padding:clamp(8px,1.2vw,14px);background:radial-gradient(80% 70% at 50% 35%,#2a2116 0%,var(--stage) 70%)}
-.media video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#000}
-.stamp{position:absolute;top:-11px;right:clamp(14px,2vw,26px);padding:3px 12px;border:2px solid #c8234a;border-radius:8px;color:#c8234a;background:var(--card);font-weight:780;font-size:.8rem;letter-spacing:.14em;transform:rotate(-4deg)}
-.txt{padding:clamp(4px,1vw,14px) clamp(6px,1.6vw,22px) clamp(10px,1.2vw,14px) 0}
-.demo.rechts .txt{padding-left:clamp(6px,1.6vw,22px);padding-right:0}
-.txt .idea{margin-bottom:14px}
-.txt h2{font-size:clamp(1.6rem,1.1rem + 1.6vw,2.5rem)}
-.txt h2 a{text-decoration:none}
-.txt h2 a::after{content:"";position:absolute;inset:0;border-radius:26px}
-.txt h2 a:focus-visible{outline:0}
-.demo:has(h2 a:focus-visible){outline:2.5px solid var(--gold-ink);outline-offset:3px}
-.zeile{margin:10px 0 0;font-size:1.05rem;color:var(--ink-2)}
-.pkte{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px;font-size:.95rem}
-.pkte li{display:flex;gap:10px;align-items:baseline}
-.pkte li::before{content:"";flex:none;width:14px;height:4px;border-radius:2px;background:var(--dot);transform:translateY(-3px)}
-.mehr{display:inline-block;margin-top:18px;font-weight:650;font-size:.93rem;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:5px}
-.leer{margin:24px 0 0;color:var(--muted)}
-.quellen{margin:clamp(22px,3vw,32px) 0 clamp(40px,5vw,64px);display:grid;gap:8px;font-size:.84rem;color:var(--muted);max-width:90ch}
-.quellen p{margin:0}
-.quellen a{color:var(--ink-2)}
-@media (max-width:900px){.intro{grid-template-columns:1fr}.demo,.demo.rechts{grid-template-columns:1fr}.demo.rechts .media{order:0}.txt,.demo.rechts .txt{padding:4px 8px 10px}.hint{margin-left:0}}
-@media (max-width:520px){.filter button{min-height:44px;padding:0 13px;font-size:.88rem}.demo{border-radius:20px;padding:14px 10px 10px}.media{border-radius:14px;padding:7px}.txt h2 a::after{border-radius:20px}}
+.filter button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 15px;border:0;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 1px #3d3a49;color:var(--ink-2);font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;transition:box-shadow .2s,color .2s,background-color .2s}
+.filter button:hover{color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink-2)}
+.filter button[aria-pressed="true"]{background:var(--gold);color:var(--ground);box-shadow:none}
+.filter .n{font-size:.78rem;font-weight:700;font-variant-numeric:tabular-nums}
+.hint{margin-left:auto;font-size:.86rem;color:var(--dim)}
+.hint b{color:var(--ink-2);font-weight:600}
+.blaetter{list-style:none;margin:clamp(32px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,3.4vw,48px) clamp(16px,2vw,28px)}
+.blaetter li[hidden]{display:none}
+.karte{display:flex;flex-direction:column;height:100%;text-decoration:none;color:inherit}
+.karte .clip{position:relative;overflow:hidden;border-radius:2px;aspect-ratio:16/9;background:#000}
+.karte .clip img,.karte .clip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1s var(--ease),opacity .4s}
+.karte .clip video{opacity:0;pointer-events:none}
+.karte .clip video.an{opacity:1}
+.karte:hover .clip img{transform:scale(1.035)}
+.karte .frame .stamp-s{position:absolute;right:16px;top:18px;z-index:2;background:rgb(11 10 16 / .72)}
+.karte .mark{position:absolute;left:18px;bottom:18px;z-index:2;padding:5px 11px;border-radius:999px;background:rgb(11 10 16 / .86);color:var(--ink);font-size:.8rem;font-weight:650}
+.karte .br{margin-top:16px;color:var(--dim);font-size:.88rem}
+.karte h2{margin-top:2px;font-size:clamp(1.25rem,1.05rem + .6vw,1.55rem);font-weight:720;letter-spacing:-.02em}
+.karte p{margin-top:6px;color:var(--ink-2);font-size:.96rem}
+.karte .go{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:6px;min-height:44px;color:var(--gold);font-weight:650;font-size:.94rem;text-decoration:underline;text-decoration-color:rgb(244 191 95 / .45)}
+.karte:hover .go{text-decoration-color:var(--gold)}
+.karte:focus-visible{outline:0}
+.karte:focus-visible .frame{outline:2px solid var(--gold);outline-offset:4px}
+.leer{margin-top:24px;color:var(--dim)}
+.unten{margin-top:clamp(48px,6vw,80px)}
+@media (max-width:1000px){.blaetter{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:1fr}.hint{margin-left:0}}
+@media (max-width:620px){.blaetter{grid-template-columns:1fr}}
+/* Detail-Zettel */
+.zettel{width:min(1080px,calc(100vw - 32px));background:var(--sheet);box-shadow:0 1px 0 rgb(255 255 255 / .05) inset,0 40px 80px -30px #000;max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:4px;color:var(--ink);overflow:auto;overscroll-behavior:contain;scrollbar-color:#3a3746 var(--sheet)}
+.zettel::backdrop{background:rgb(5 4 8 / .8)}
+.zettel[open]{animation:hinlegen .5s var(--ease)}
+.zettel[open]::backdrop{animation:dunkel .4s ease-out}
+@keyframes hinlegen{from{opacity:0;transform:translateY(28px) rotate(-1.2deg)}to{opacity:1;transform:none}}
+@keyframes dunkel{from{opacity:0}}
+.z-in{padding:24px clamp(18px,3vw,36px) 26px}
+.z-kopf{display:flex;align-items:center;gap:14px}
+.z-kopf .zu{margin-left:auto;flex:none;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 1px #3d3a49;color:var(--ink);cursor:pointer}
+.z-kopf .zu:hover{color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.z-kopf .zu svg{width:18px;height:18px}
+.z-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);grid-template-areas:"geraet txt" "geraet btns";grid-template-rows:1fr 1fr;gap:0 clamp(24px,3.4vw,48px);margin-top:20px}
+.z-geraet{grid-area:geraet;align-self:center}.z-txt{grid-area:txt;align-self:end}.z-btns{grid-area:btns;align-self:start}
+.z-grid .desk{margin:0}
+.z-txt h2{font-size:clamp(1.9rem,1.2rem + 2vw,3rem);font-weight:760;letter-spacing:-.035em}
+.z-txt .idea{margin-top:14px}
+.z-satz{margin-top:14px;color:var(--ink-2);font-size:clamp(1.04rem,1rem + .3vw,1.18rem);line-height:1.5;max-width:40ch}
+.z-btns{display:flex;flex-wrap:wrap;gap:10px;padding-top:24px}
+.z-cap{margin-top:10px;color:var(--dim);font-size:.84rem}
+.z-note{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);color:var(--dim);font-size:.8rem;line-height:1.5}
+.z-note:empty{display:none}
+.z-note a{color:var(--ink-2)}
+@media (max-width:860px){.z-grid{grid-template-columns:1fr;grid-template-areas:"txt" "geraet" "btns";grid-template-rows:none;gap:18px}.z-btns{padding-top:0}}
+@media (max-width:640px){.zettel{width:100vw;max-height:100dvh;border-radius:0}.z-in{padding:16px 16px 22px}.z-btns .btn{width:100%}}
+@media (prefers-reduced-motion:reduce){.zettel[open],.zettel[open]::backdrop{animation:none}.karte .clip img{transition:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
 <header class="top"><div class="wrap">
-  <a class="logo" href="/" aria-label="NUVORA Studio, zur Startseite"><img class="av" src="/assets/brand/nuvora-n-128.webp" alt="" width="40" height="40"><span><b>NUVORA</b><small>STUDIO</small></span></a>
-  <a class="l" href="/arbeiten/" aria-current="page">Alle Arbeiten</a>
-  <a class="l" href="/#preise">Preise</a>
+  <a class="logo" href="/" aria-label="NUVORA Studio, zur Startseite"><img src="/assets/brand/nuvora-n-128.webp" alt="" width="36" height="36"><b>NUVORA<span>STUDIO</span></b></a>
+  <nav class="menu" aria-label="Hauptmenü"><a href="/arbeiten/" aria-current="page">Alle Arbeiten</a><a href="/#preise">Preise</a><a href="/#ablauf">Ablauf</a></nav>
   <a class="btn btn-g" href="/#anfrage">Vorschau anfragen</a>
 </div></header>
-<main class="wrap">
-  <p class="crumb"><a href="/">Start</a> / Arbeiten</p>
+<main id="inhalt" class="wrap">
+  <nav class="crumb" aria-label="Brotkrumen"><a href="/">Start</a><span aria-hidden="true">/</span><span aria-current="page">Arbeiten</span></nav>
   <div class="intro">
     <h1>Eine Idee je Branche.</h1>
     <p>Jede Demo zeigt, wie eine Seite für einen Betrieb aus der Region aussehen kann, mit einer Idee, die zur Branche passt. Gebaut habe ich sie selbst, in Burbach. Die Idee übertrage ich gern auf Ihren Betrieb.</p>
   </div>
   <div class="bar">
     <div class="filter" role="group" aria-label="Demos nach Branche filtern" hidden><button type="button" data-g="alle" aria-pressed="true">Alle <span class="n">7</span></button><button type="button" data-g="Handwerk" aria-pressed="false">Handwerk <span class="n">3</span></button><button type="button" data-g="Bäckerei" aria-pressed="false">Bäckerei <span class="n">1</span></button><button type="button" data-g="Kfz" aria-pressed="false">Kfz <span class="n">1</span></button><button type="button" data-g="Friseur" aria-pressed="false">Friseur <span class="n">1</span></button><button type="button" data-g="Onlineshop" aria-pressed="false">Onlineshop <span class="n">1</span></button></div>
-    <p class="hint"><b>Betriebe erfunden (außer meinem Beispiel-Shop Full Clean), Fotos KI-generiert.</b> <span id="f-status" role="status">7 Demos</span></p>
+    <p class="hint"><b>Betriebe erfunden, Fotos KI-generiert.</b> Ausnahme: mein Beispiel-Shop Full Clean. <span id="f-status" role="status">7 Demos</span></p>
   </div>
-  <ul class="demos">
-    <li class="demo" data-g="Handwerk" style="--dot:#b5562a">
-      <div class="media"><video muted playsinline preload="none" width="1280" height="720" data-src="../assets/show/gratlinie.mp4" poster="../assets/show/gratlinie-p.webp" aria-label="Bildschirmaufnahme der Demo Gratlinie Bedachungen"></video><span class="stamp">DEMO</span></div>
-      <div class="txt">
-        <span class="idea"><i></i>Idee: Dach im Schnitt</span>
-        <h2><a href="gratlinie/">Gratlinie Bedachungen</a></h2>
-        <p class="zeile">Dachdecker · Das Dach baut sich beim Scrollen Schicht für Schicht auf.</p>
-        <ul class="pkte"><li>Dachaufbau als Zeichnung, die beim Scrollen wächst</li><li>Sturmschaden-Notdienst mit Anruf-Knopf</li><li>Leistungen mit Baustellenfotos</li></ul>
-        <span class="mehr" aria-hidden="true">Zur Projektseite</span>
-      </div>
+  <ul class="blaetter">
+    <li data-g="Handwerk" style="--dot:#b5562a">
+      <a class="karte" href="gratlinie/">
+        <div class="frame"><div class="clip"><img src="../assets/show/gratlinie-k.webp" alt="Standbild der Demo Gratlinie Bedachungen" width="480" height="270" decoding="async"><video muted playsinline loop preload="none" data-src="../assets/show/gratlinie-kurz.mp4" aria-hidden="true"></video></div><span class="stamp-s">DEMO</span><span class="mark">Dach im Schnitt</span></div>
+        <span class="br">Dachdecker</span>
+        <h2>Gratlinie Bedachungen</h2>
+        <p>Das Dach baut sich beim Scrollen Schicht für Schicht auf.</p>
+        <span class="go">Genauer ansehen</span>
+      </a>
     </li>
-    <li class="demo rechts" data-g="Handwerk" style="--dot:#f5b301">
-      <div class="media"><video muted playsinline preload="none" width="1280" height="720" data-src="../assets/show/hellwatt.mp4" poster="../assets/show/hellwatt-p.webp" aria-label="Bildschirmaufnahme der Demo Hellwatt Elektro &amp; Solar"></video><span class="stamp">DEMO</span></div>
-      <div class="txt">
-        <span class="idea"><i></i>Idee: Sonnenrechner</span>
-        <h2><a href="hellwatt/">Hellwatt Elektro &amp; Solar</a></h2>
-        <p class="zeile">Elektro und Photovoltaik · Dachfläche einstellen, das Haus zeigt den Ertrag.</p>
-        <ul class="pkte"><li>Sonnenrechner mit Haus, auf dem die Module wachsen</li><li>Rechnerwerte landen automatisch in der Anfrage</li><li>Leistungen als Kacheln mit Fotos</li></ul>
-        <span class="mehr" aria-hidden="true">Zur Projektseite</span>
-      </div>
+    <li data-g="Handwerk" style="--dot:#f5b301">
+      <a class="karte" href="hellwatt/">
+        <div class="frame"><div class="clip"><img src="../assets/show/hellwatt-k.webp" alt="Standbild der Demo Hellwatt Elektro &amp; Solar" width="480" height="270" decoding="async"><video muted playsinline loop preload="none" data-src="../assets/show/hellwatt-kurz.mp4" aria-hidden="true"></video></div><span class="stamp-s">DEMO</span><span class="mark">Sonnenrechner</span></div>
+        <span class="br">Elektro und Photovoltaik</span>
+        <h2>Hellwatt Elektro &amp; Solar</h2>
+        <p>Dachfläche einstellen, das Haus zeigt den Ertrag.</p>
+        <span class="go">Genauer ansehen</span>
+      </a>
     </li>
-    <li class="demo" data-g="Bäckerei" style="--dot:#e9b44c">
-      <div class="media"><video muted playsinline preload="none" width="1280" height="720" data-src="../assets/show/krustenglueck.mp4" poster="../assets/show/krustenglueck-p.webp" aria-label="Bildschirmaufnahme der Demo Krustenglück Backstube"></video><span class="stamp">DEMO</span></div>
-      <div class="txt">
-        <span class="idea"><i></i>Idee: Ofenplan live</span>
-        <h2><a href="krustenglueck/">Krustenglück Backstube</a></h2>
-        <p class="zeile">Bäckerei · Zeigt nach Uhrzeit, was gerade aus dem Ofen kommt.</p>
-        <ul class="pkte"><li>Ofenplan mit Live-Uhrzeit</li><li>Vorbestellung mit Mengen und Summe</li><li>Öffnungszeiten, der heutige Tag hervorgehoben</li></ul>
-        <span class="mehr" aria-hidden="true">Zur Projektseite</span>
-      </div>
+    <li data-g="Bäckerei" style="--dot:#e9b44c">
+      <a class="karte" href="krustenglueck/">
+        <div class="frame"><div class="clip"><img src="../assets/show/krustenglueck-k.webp" alt="Standbild der Demo Krustenglück Backstube" width="480" height="270" decoding="async"><video muted playsinline loop preload="none" data-src="../assets/show/krustenglueck-kurz.mp4" aria-hidden="true"></video></div><span class="stamp-s">DEMO</span><span class="mark">Ofenplan live</span></div>
+        <span class="br">Bäckerei</span>
+        <h2>Krustenglück Backstube</h2>
+        <p>Zeigt nach Uhrzeit, was gerade aus dem Ofen kommt.</p>
+        <span class="go">Genauer ansehen</span>
+      </a>
     </li>
-    <li class="demo rechts" data-g="Handwerk" style="--dot:#aab597">
-      <div class="media"><video muted playsinline preload="none" width="1280" height="720" data-src="../assets/show/farbkante.mp4" poster="../assets/show/farbkante-p.webp" aria-label="Bildschirmaufnahme der Demo Farbkante Malerwerkstatt"></video><span class="stamp">DEMO</span></div>
-      <div class="txt">
-        <span class="idea"><i></i>Idee: Farbprobe am Foto</span>
-        <h2><a href="farbkante/">Farbkante Malerwerkstatt</a></h2>
-        <p class="zeile">Maler · Farbe antippen, die Wand im Zimmerfoto wechselt mit.</p>
-        <ul class="pkte"><li>Farbprobe mit acht Farbtönen am Raumfoto</li><li>Wunschfarbe landet in der Anfrage</li><li>Leistungen innen und außen</li></ul>
-        <span class="mehr" aria-hidden="true">Zur Projektseite</span>
-      </div>
+    <li data-g="Handwerk" style="--dot:#aab597">
+      <a class="karte" href="farbkante/">
+        <div class="frame"><div class="clip"><img src="../assets/show/farbkante-k.webp" alt="Standbild der Demo Farbkante Malerwerkstatt" width="480" height="270" decoding="async" loading="lazy"><video muted playsinline loop preload="none" data-src="../assets/show/farbkante-kurz.mp4" aria-hidden="true"></video></div><span class="stamp-s">DEMO</span><span class="mark">Farbprobe am Foto</span></div>
+        <span class="br">Maler</span>
+        <h2>Farbkante Malerwerkstatt</h2>
+        <p>Farbe antippen, die Wand im Zimmerfoto wechselt mit.</p>
+        <span class="go">Genauer ansehen</span>
+      </a>
     </li>
-    <li class="demo" data-g="Kfz" style="--dot:#e94a3a">
-      <div class="media"><video muted playsinline preload="none" width="1280" height="720" data-src="../assets/show/kfz-muster.mp4" poster="../assets/show/kfz-muster-p.webp" aria-label="Bildschirmaufnahme der Demo Kfz Muster"></video><span class="stamp">DEMO</span></div>
-      <div class="txt">
-        <span class="idea"><i></i>Idee: Lichtkegel</span>
-        <h2><a href="kfz-muster/">Kfz Muster</a></h2>
-        <p class="zeile">Kfz-Meisterbetrieb · Die Maus wird zur Taschenlampe in der Werkstatt.</p>
-        <ul class="pkte"><li>Lichtkegel im Kopfbild</li><li>Freie Termine auf einen Blick</li><li>HU-Rechner: Wann ist Ihre HU fällig?</li></ul>
-        <span class="mehr" aria-hidden="true">Zur Projektseite</span>
-      </div>
+    <li data-g="Kfz" style="--dot:#e94a3a">
+      <a class="karte" href="kfz-muster/">
+        <div class="frame"><div class="clip"><img src="../assets/show/kfz-muster-k.webp" alt="Standbild der Demo Kfz Muster" width="480" height="270" decoding="async" loading="lazy"><video muted playsinline loop preload="none" data-src="../assets/show/kfz-muster-kurz.mp4" aria-hidden="true"></video></div><span class="stamp-s">DEMO</span><span class="mark">Lichtkegel</span></div>
+        <span class="br">Kfz-Meisterbetrieb</span>
+        <h2>Kfz Muster</h2>
+        <p>Die Maus wird zur Taschenlampe in der Werkstatt.</p>
+        <span class="go">Genauer ansehen</span>
+      </a>
     </li>
-    <li class="demo rechts" data-g="Friseur" style="--dot:#c9a24a">
-      <div class="media"><video muted playsinline preload="none" width="1280" height="720" data-src="../assets/show/salon-muster.mp4" poster="../assets/show/salon-muster-p.webp" aria-label="Bildschirmaufnahme der Demo Salon Muster"></video><span class="stamp">DEMO</span></div>
-      <div class="txt">
-        <span class="idea"><i></i>Idee: Preistafel</span>
-        <h2><a href="salon-muster/">Salon Muster</a></h2>
-        <p class="zeile">Barber und Hairlounge · Die Preise hängen wie an der Ladenwand auf einer Tafel.</p>
-        <ul class="pkte"><li>Preistafel für Herren und Damen</li><li>Walk-ins ohne Termin</li><li>Gutschein für den Beautyday</li></ul>
-        <span class="mehr" aria-hidden="true">Zur Projektseite</span>
-      </div>
+    <li data-g="Friseur" style="--dot:#c9a24a">
+      <a class="karte" href="salon-muster/">
+        <div class="frame"><div class="clip"><img src="../assets/show/salon-muster-k.webp" alt="Standbild der Demo Salon Muster" width="480" height="270" decoding="async" loading="lazy"><video muted playsinline loop preload="none" data-src="../assets/show/salon-muster-kurz.mp4" aria-hidden="true"></video></div><span class="stamp-s">DEMO</span><span class="mark">Preistafel</span></div>
+        <span class="br">Barber und Hairlounge</span>
+        <h2>Salon Muster</h2>
+        <p>Die Preise hängen wie an der Ladenwand auf einer Tafel.</p>
+        <span class="go">Genauer ansehen</span>
+      </a>
     </li>
-    <li class="demo" data-g="Onlineshop" style="--dot:#7fc8d8">
-      <div class="media"><video muted playsinline preload="none" width="1280" height="720" data-src="../assets/show/fullclean.mp4" poster="../assets/show/fullclean-p.webp" aria-label="Bildschirmaufnahme der Demo Full Clean"></video><span class="stamp">DEMO</span></div>
-      <div class="txt">
-        <span class="idea"><i></i>Idee: Shop mit Sets</span>
-        <h2><a href="full-clean/">Full Clean</a></h2>
-        <p class="zeile">Onlineshop · Shopify-Shop mit Produktseiten und Sets zum Sparen.</p>
-        <ul class="pkte"><li>Produktseiten mit Anwendung</li><li>Sets und Bundles zum Sparen</li><li>Kasse über Shopify</li></ul>
-        <span class="mehr" aria-hidden="true">Zur Projektseite</span>
-      </div>
+    <li data-g="Onlineshop" style="--dot:#7fc8d8">
+      <a class="karte" href="full-clean/">
+        <div class="frame"><div class="clip"><img src="../assets/show/fullclean-k.webp" alt="Standbild der Demo Full Clean" width="480" height="270" decoding="async" loading="lazy"><video muted playsinline loop preload="none" data-src="../assets/show/fullclean-kurz.mp4" aria-hidden="true"></video></div><span class="stamp-s">BEISPIEL</span><span class="mark">Shop mit Sets</span></div>
+        <span class="br">Onlineshop</span>
+        <h2>Full Clean</h2>
+        <p>Shopify-Shop mit Produktseiten und Sets zum Sparen.</p>
+        <span class="go">Genauer ansehen</span>
+      </a>
     </li>
   </ul>
-  <div class="quellen">
-    <p>Die Betriebe, Namen, Adressen und Telefonnummern in diesen Demos sind frei erfunden, die Fotos sind KI-generiert. Ausnahme: Full Clean ist mein eigener Beispiel-Shop von NUVORA Studio. Echte Kundenprojekte zeige ich nur mit Zustimmung des Betriebs.</p>
-    <p>Kfz Muster: Bildnachweis: „Car repair in an auto shop with tools and equipment present on the floor and a partially disassembled vehicle on a lift“ von Shixart1985, <a href="https://commons.wikimedia.org/wiki/File:Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg" rel="noopener">Wikimedia Commons</a>, Lizenz <a href="https://creativecommons.org/licenses/by/2.0/deed.de" rel="noopener">CC BY 2.0</a>, bearbeitet (Ausschnitt, Schwarz-Weiß, als Bildschirmaufnahme im Video). Die übrigen Fotos dieser Demo sind KI-generiert.</p>
+  <div class="quellen unten">
+    <p>Die Betriebe, Namen, Adressen und Telefonnummern in diesen Demos sind frei erfunden, die Fotos sind KI-generiert. Ausnahme: Full Clean ist mein eigener Beispiel-Shop von NUVORA Studio. Echte Kundenprojekte zeige ich erst, wenn der Betrieb zustimmt.</p>
+    <p>Kfz Muster: Bildnachweis: „Car repair in an auto shop with tools and equipment present on the floor and a partially disassembled vehicle on a lift“ von Shixart1985, <a href="https://commons.wikimedia.org/wiki/File:Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg" rel="noopener">Wikimedia Commons</a>, Lizenz <a href="https://creativecommons.org/licenses/by/2.0/deed.de" rel="noopener">CC BY 2.0</a>, bearbeitet (Ausschnitt, Schwarz-Weiß, als Bildschirmaufnahme im Video und in den Standbildern). Die übrigen Fotos dieser Demo sind KI-generiert.</p>
   </div>
-  <section class="cta" aria-labelledby="h-cta">
-    <div><h2 id="h-cta">Wie sähe das für Ihren Betrieb aus?</h2><p>Ich baue Ihnen eine kostenlose Vorschau mit Ihrem Namen und Ihren Leistungen. Erst sehen, dann zahlen. Den Preis bekommen Sie vorher schriftlich, Pakete gibt es ab 350 €.</p></div>
-    <div class="btns"><a class="btn btn-d" href="/#anfrage">Gratis-Vorschau anfragen</a><a class="btn btn-o" href="/#preise">Preise ansehen</a></div>
+  <section class="sheet cta" aria-labelledby="h-cta" style="margin-top:clamp(40px,5vw,64px)">
+    <div><h2 id="h-cta">Wie sähe das für Ihren Betrieb aus?</h2><p>Ich baue Ihnen eine kostenlose Vorschau mit Ihrem Namen und Ihren Leistungen, in der Regel innerhalb von 2 Werktagen. Erst sehen, dann zahlen. Den Preis bekommen Sie vorher schriftlich, Pakete gibt es ab <span class="num">350 €</span>.</p></div>
+    <div class="btns"><a class="btn btn-g" href="/#anfrage">Gratis-Vorschau anfragen</a><a class="btn btn-o" href="/#preise">Preise ansehen</a></div>
   </section>
 </main>
-<footer><div class="wrap"><span>© 2026 NUVORA Studio · Webdesign aus Burbach</span><nav aria-label="Rechtliches"><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></nav></div></footer>
+<dialog id="zettel" class="zettel" aria-labelledby="z-name">
+  <div class="z-in">
+    <div class="z-kopf shead"><b id="z-br">Demo</b><span class="stamp-s" id="z-stempel">DEMO</span><button type="button" class="zu" id="z-zu" aria-label="Zettel schließen" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="z-grid">
+      <div class="z-geraet">
+        <div class="desk">
+          <div class="lap"><div class="scr"><video id="z-lap" muted playsinline loop preload="none" aria-label="Bildschirmaufnahme der Demo am Computer"></video></div></div>
+          <div class="base" aria-hidden="true"></div>
+          <div class="phone"><div class="scr"><video id="z-tel" muted playsinline loop preload="none" aria-label="Dieselbe Demo auf dem Handy"></video></div></div>
+        </div>
+        <p class="z-cap"><span class="nur-gross">Aufnahme vom PC und vom Handy</span><span class="nur-klein">Aufnahme vom Handy</span></p>
+      </div>
+      <div class="z-txt">
+        <h2 id="z-name">Demo</h2>
+        <span class="idea" id="z-idee-w"><i></i><span id="z-idee"></span></span>
+        <p class="z-satz" id="z-satz"></p>
+      </div>
+      <div class="z-btns"><a class="btn btn-g" id="z-seite" href="#">Projektseite <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-o" id="z-zwei" href="/#anfrage">Vorschau anfragen</a></div>
+    </div>
+    <p class="z-note" id="z-note"></p>
+  </div>
+</dialog>
+<footer><div class="wrap"><span>© 2026 NUVORA Studio · Webdesign aus Burbach</span><nav aria-label="Rechtliches"><a href="/">Startseite</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></nav></div></footer>
+<script type="application/json" id="demo-daten">[{"slug": "gratlinie", "show": "gratlinie", "name": "Gratlinie Bedachungen", "branche": "Dachdecker", "idee": "Dach im Schnitt", "zeile": "Das Dach baut sich beim Scrollen Schicht für Schicht auf.", "farbe": "#b5562a", "shop": false, "demo": null, "note": "Betrieb frei erfunden, Fotos KI-generiert."}, {"slug": "hellwatt", "show": "hellwatt", "name": "Hellwatt Elektro & Solar", "branche": "Elektro und Photovoltaik", "idee": "Sonnenrechner", "zeile": "Dachfläche einstellen, das Haus zeigt den Ertrag.", "farbe": "#f5b301", "shop": false, "demo": null, "note": "Betrieb frei erfunden, Fotos KI-generiert."}, {"slug": "krustenglueck", "show": "krustenglueck", "name": "Krustenglück Backstube", "branche": "Bäckerei", "idee": "Ofenplan live", "zeile": "Zeigt nach Uhrzeit, was gerade aus dem Ofen kommt.", "farbe": "#e9b44c", "shop": false, "demo": null, "note": "Betrieb frei erfunden, Fotos KI-generiert."}, {"slug": "farbkante", "show": "farbkante", "name": "Farbkante Malerwerkstatt", "branche": "Maler", "idee": "Farbprobe am Foto", "zeile": "Farbe antippen, die Wand im Zimmerfoto wechselt mit.", "farbe": "#aab597", "shop": false, "demo": null, "note": "Betrieb frei erfunden, Fotos KI-generiert."}, {"slug": "kfz-muster", "show": "kfz-muster", "name": "Kfz Muster", "branche": "Kfz-Meisterbetrieb", "idee": "Lichtkegel", "zeile": "Die Maus wird zur Taschenlampe in der Werkstatt.", "farbe": "#e94a3a", "shop": false, "demo": null, "note": "Bildnachweis: „Car repair in an auto shop with tools and equipment present on the floor and a partially disassembled vehicle on a lift“ von Shixart1985, <a href=\"https://commons.wikimedia.org/wiki/File:Car_repair_in_an_auto_shop_with_tools_and_equipment_present_on_the_floor_and_a_partially_disassembled_vehicle_on_a_lift.jpg\" rel=\"noopener\">Wikimedia Commons<\/a>, Lizenz <a href=\"https://creativecommons.org/licenses/by/2.0/deed.de\" rel=\"noopener\">CC BY 2.0<\/a>, bearbeitet (Ausschnitt, Schwarz-Weiß, als Bildschirmaufnahme im Video und in den Standbildern). Die übrigen Fotos dieser Demo sind KI-generiert."}, {"slug": "salon-muster", "show": "salon-muster", "name": "Salon Muster", "branche": "Barber und Hairlounge", "idee": "Preistafel", "zeile": "Die Preise hängen wie an der Ladenwand auf einer Tafel.", "farbe": "#c9a24a", "shop": false, "demo": null, "note": "Betrieb frei erfunden, Fotos KI-generiert."}, {"slug": "full-clean", "show": "fullclean", "name": "Full Clean", "branche": "Onlineshop", "idee": "Shop mit Sets", "zeile": "Shopify-Shop mit Produktseiten und Sets zum Sparen.", "farbe": "#7fc8d8", "shop": true, "demo": null, "note": "Die Fotos dieser Demo sind KI-generierte Symbolbilder."}]</script>
 <script>
 (() => {
-  // Filter nach Branche (ohne JavaScript bleiben alle Demos sichtbar).
-  const leiste = document.querySelector('.filter'), karten = [...document.querySelectorAll('.demo')];
-  const status = document.querySelector('#f-status');
-  const seiten = () => { let i = 0; karten.forEach(k => { if (!k.hidden) k.classList.toggle('rechts', i++ % 2 === 1); }); };
+  const $ = s => document.querySelector(s);
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const sparen = !!(navigator.connection && navigator.connection.saveData);
+  const bewegt = !ruhig && !sparen; // sonst nur Standbilder
+  const karten = [...document.querySelectorAll('.blaetter > li')];
+  const daten = JSON.parse($('#demo-daten').textContent);
+
+  // Filter nach Branche (ohne JavaScript bleiben alle Blätter sichtbar).
+  const leiste = $('.filter'), status = $('#f-status');
   leiste.hidden = false;
   leiste.addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b) return;
     leiste.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
     const g = b.dataset.g; let n = 0;
-    karten.forEach(k => { k.hidden = g !== 'alle' && k.dataset.g !== g; if (k.hidden) k.querySelector('video').pause(); else n++; });
-    seiten();
+    karten.forEach(k => { k.hidden = g !== 'alle' && k.dataset.g !== g; if (k.hidden) stopp(k.querySelector('video')); else n++; });
     status.textContent = n === 1 ? '1 Demo' : n + ' Demos';
   });
-  // Vorschau-Videos: laden erst beim Sichtbarwerden oder Hover, laufen einmal durch, pausieren außerhalb.
-  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const sparen = navigator.connection && navigator.connection.saveData;
-  if (ruhig || sparen) return;
-  const vids = karten.map(k => k.querySelector('video'));
-  const start = v => {
-    vids.forEach(x => { if (x !== v) x.pause(); });
-    if (!v.getAttribute('src')) v.src = v.dataset.src;
-    if (v.ended) v.currentTime = 0;
-    v.play().catch(() => {});
-  };
-  vids.forEach(v => {
-    v.addEventListener('ended', () => { v.currentTime = 0; });
-    v.closest('.demo').addEventListener('pointerenter', ev => { if (ev.pointerType === 'mouse') start(v); });
+
+  // Kurzclip im Blatt: lädt erst beim Überfahren mit der Maus, pausiert beim Verlassen und außerhalb des Sichtfelds.
+  function stopp(v) { if (v) { v.pause(); v.classList.remove('an'); } }
+  const kurzIO = new IntersectionObserver(es => es.forEach(x => { if (!x.isIntersecting) stopp(x.target.querySelector('video')); }));
+  karten.forEach(k => {
+    const v = k.querySelector('video'); kurzIO.observe(k);
+    if (!bewegt) return;
+    v.addEventListener('playing', () => v.classList.add('an'));
+    k.addEventListener('pointerenter', ev => {
+      if (ev.pointerType !== 'mouse') return;
+      if (!v.getAttribute('src')) v.src = v.dataset.src;
+      v.play().catch(() => {});
+    });
+    k.addEventListener('pointerleave', () => stopp(v));
   });
-  const io = new IntersectionObserver(eintraege => eintraege.forEach(e => {
-    const v = e.target.querySelector('video');
-    if (e.isIntersecting) { if (!v.dataset.lief) { v.dataset.lief = '1'; start(v); } }
-    else v.pause();
-  }), { threshold: .6 });
-  karten.forEach(k => io.observe(k));
+
+  // Detail-Zettel
+  const dlg = $('#zettel');
+  if (!dlg || typeof dlg.showModal !== 'function') return; // alter Browser: Karte führt zur Projektseite
+  const lap = $('#z-lap'), tel = $('#z-tel'), vids = [lap, tel];
+  let opener = null;
+  const setze = (v, src, poster) => { v.pause(); v.removeAttribute('src'); v.load(); v.dataset.src = src; v.poster = poster; v.classList.remove('an'); };
+  function oeffne(i, von) {
+    const d = daten[i]; opener = von;
+    dlg.style.setProperty('--dot', d.farbe);
+    $('#z-br').textContent = d.branche;
+    $('#z-stempel').textContent = d.shop ? 'BEISPIEL' : 'DEMO';
+    $('#z-name').textContent = d.name;
+    $('#z-idee').textContent = 'Idee: ' + d.idee;
+    $('#z-satz').textContent = d.zeile;
+    $('#z-seite').href = d.slug + '/';
+    const b2 = $('#z-zwei');
+    if (d.demo) { b2.href = d.demo; b2.textContent = 'Demo ansehen'; b2.rel = 'noopener'; }
+    else if (d.shop) { b2.href = 'https://nuvora-studio.com'; b2.textContent = 'Vorlagen & fertige Shops'; b2.rel = 'noopener'; }
+    else { b2.href = '/#anfrage'; b2.textContent = 'Vorschau anfragen'; b2.removeAttribute('rel'); }
+    $('#z-note').innerHTML = d.note;
+    setze(lap, '../assets/show/' + d.show + '.mp4', '../assets/show/' + d.show + '-p.webp');
+    setze(tel, '../assets/show/' + d.show + '-m.mp4', '../assets/show/' + d.show + '-m-p.webp');
+    dlg.showModal();
+    dlg.scrollTop = 0;
+  }
+  // Videos im Zettel: Quelle erst, wenn das Gerät zu sehen ist; außerhalb des Sichtfelds Pause.
+  const zIO = new IntersectionObserver(es => es.forEach(x => {
+    const v = x.target;
+    if (x.isIntersecting && dlg.open && bewegt && v.offsetParent !== null) {
+      if (!v.getAttribute('src')) v.src = v.dataset.src;
+      v.play().catch(() => {});
+    } else v.pause();
+  }), { threshold: .4 });
+  vids.forEach(v => zIO.observe(v));
+
+  karten.forEach((k, i) => {
+    const a = k.querySelector('a.karte');
+    a.setAttribute('aria-haspopup', 'dialog');
+    a.addEventListener('click', ev => {
+      if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; // neuer Tab bleibt Projektseite
+      ev.preventDefault(); oeffne(i, a);
+    });
+  });
+  dlg.addEventListener('close', () => {
+    vids.forEach(v => v.pause());
+    if (opener) opener.focus();
+  });
+  $('#z-zu').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', ev => { if (ev.target === dlg) dlg.close(); }); // Klick neben den Zettel
+  // Fokus bleibt im Zettel (Tab und Umschalt+Tab laufen im Kreis); Esc schließt (eingebaut).
+  dlg.addEventListener('keydown', ev => {
+    if (ev.key !== 'Tab') return;
+    const f = [...dlg.querySelectorAll('a[href],button:not([disabled])')].filter(x => x.offsetParent !== null);
+    if (!f.length) return;
+    const erst = f[0], letzt = f[f.length - 1];
+    if (ev.shiftKey && document.activeElement === erst) { ev.preventDefault(); letzt.focus(); }
+    else if (!ev.shiftKey && document.activeElement === letzt) { ev.preventDefault(); erst.focus(); }
+  });
 })();
 </script>
 </body>

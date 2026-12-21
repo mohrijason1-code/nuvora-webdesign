@@ -44,7 +44,7 @@
 - Rechtstexte: Impressum und Datenschutz kommen von einem Rechtstext-Dienst oder Anwalt; NUVORA baut sie ein.
 
 ## Seiten
-- [Startseite Webdesign](https://web.nuvora-studio.com/): Demos im Laptop- und Handy-Rahmen, drei Arbeiten, Google-Bewertung, Preisliste, Ablauf, Fragen, Anfrage
+- [Startseite Webdesign](https://web.nuvora-studio.com/): Demos im Laptop- und Handy-Rahmen, drei Arbeiten mit Kurzclips, „Drei Anliegen, drei Demos“ (Anliegen mit Lösung und Demo-Clip), Preisliste, Ablauf, Google-Bewertung, Register nach Ort und Thema, Fragen, Anfrage
 - [Alle Arbeiten](https://web.nuvora-studio.com/arbeiten/): Übersicht aller Demos mit Branchen-Filter
 - [Webdesign Burbach](https://web.nuvora-studio.com/webdesign-burbach/)
 - [Webdesign Siegen und Siegerland](https://web.nuvora-studio.com/webdesign-siegen/)
